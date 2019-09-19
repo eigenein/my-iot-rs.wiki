@@ -1,6 +1,6 @@
 # My Internet of Things
 
-## What is it?
+## What Is It?
 
 I'm writing something similar to [Home Assistant](https://www.home-assistant.io/) from ground up for my tiny set of Wi-Fi enabled devices.
 
