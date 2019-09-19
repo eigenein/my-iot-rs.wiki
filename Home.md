@@ -17,7 +17,7 @@ I'm writing something similar to [Home Assistant](https://www.home-assistant.io/
 - Easy installation on Raspberry Pi
 - Good performance on [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)
 - No plugins, [«batteries included»](https://en.wikipedia.org/wiki/Batteries_Included)
-- Little configuration, defaults should be suitable for most users
+- Little configuration, good defaults, automatically discover things
 
 ## Getting Started
 
