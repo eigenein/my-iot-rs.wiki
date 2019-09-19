@@ -15,7 +15,7 @@ I'm writing something similar to [Home Assistant](https://www.home-assistant.io/
 - Clean code, because it's a learning project
 - Stability, it should «just work»
 - Easy installation on Raspberry Pi
-- Good performance on Raspberry Pi
+- Good performance on [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)
 - No plugins, [«batteries included»](https://en.wikipedia.org/wiki/Batteries_Included)
 - Little configuration, defaults should be suitable for most users
 
