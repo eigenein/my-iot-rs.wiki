@@ -1,7 +1,20 @@
 # My Internet of Things
 
+## What is it?
+
+I'm writing something similar to [Home Assistant](https://www.home-assistant.io/) from ground up for my tiny set of Wi-Fi enabled devices.
+
 ## Why?
 
 - I want to learn [Rust](https://www.rust-lang.org/)
 - I want it to be as less configurable as possible
 - I want it to run fast on my [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)
+
+## Principles
+
+- Clean code, because it's a learning project
+- Stability, it should «just work»
+- Easy installation on Raspberry Pi
+- Good performance on Raspberry Pi
+- No plugins, «batteries included»
+- Little configuration, defaults should be suitable for most users
