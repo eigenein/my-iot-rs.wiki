@@ -21,4 +21,6 @@ I'm writing something similar to [Home Assistant](https://www.home-assistant.io/
 
 ## Getting Started
 
-- [[Installation]]
+- [[Installation]] will help you to install My IoT
+- [[NGINX Reverse Proxy]] will help you to publish My IoT on the Internet
+- [[Automation Recipes]] may inspire you to automate something
