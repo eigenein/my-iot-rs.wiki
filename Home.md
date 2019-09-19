@@ -18,3 +18,7 @@ I'm writing something similar to [Home Assistant](https://www.home-assistant.io/
 - Good performance on Raspberry Pi
 - No plugins, [«batteries included»](https://en.wikipedia.org/wiki/Batteries_Included)
 - Little configuration, defaults should be suitable for most users
+
+## Getting Started
+
+- [[Installation]]
