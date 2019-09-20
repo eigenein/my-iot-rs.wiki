@@ -5,3 +5,4 @@
 - [[Services Overview]]
   - [[Automator]]
 - [[Automation Recipes]]
+- [[Core Concepts]]
