@@ -2,7 +2,7 @@
 
 My IoT is configured with a single [YAML](https://en.wikipedia.org/wiki/YAML) file which must contain exactly one `Settings` object.
 
-# Example
+## Example
 
 ```yaml
 http_port: 8080
