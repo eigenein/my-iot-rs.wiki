@@ -3,4 +3,5 @@
   - [[Settings]]
   - [[NGINX Reverse Proxy]]
 - [[Services Overview]]
+  - [[Automator]]
 - [[Automation Recipes]]
