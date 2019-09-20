@@ -4,6 +4,8 @@
 
 I'm writing something similar to [Home Assistant](https://www.home-assistant.io/) from ground up for my tiny set of Wi-Fi enabled devices.
 
+[[Home.png]]
+
 ## Why?
 
 - I want to learn [Rust](https://www.rust-lang.org/)
