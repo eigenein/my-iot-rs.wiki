@@ -1,3 +1,5 @@
 - [[Home]]
 - [[Installation]]
+  - [[NGINX Reverse Proxy]]
 - [[Services Overview]]
+- [[Automation Recipes]]
