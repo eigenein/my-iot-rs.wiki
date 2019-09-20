@@ -15,7 +15,7 @@ sudo make install
 
 Then, you'll need to create a configuration file `settings.yml`. It must contain exactly one object, please refer to [[Settings]] for more information.
 
-# File capabilities
+## File capabilities
 
 If you're not using [`make`](https://en.wikipedia.org/wiki/Make_(software)), you may need to manually set capabilities on the produced binary:
 
