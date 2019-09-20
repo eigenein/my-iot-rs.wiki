@@ -4,6 +4,8 @@
 
 I'm writing something similar to [Home Assistant](https://www.home-assistant.io/) from ground up for my tiny set of Wi-Fi enabled devices.
 
+And no, I didn't think about the project name long enough.
+
 [[Home.png]]
 
 ## Getting Started
