@@ -1,3 +1,28 @@
 ![as of 0.19.4](https://img.shields.io/badge/as%20of-0.19.4-green)
 
-For now please refer to: https://eigenein.com/my-iot-rs/my_iot/
+# Getting started
+
+```bash
+cargo install my-iot
+```
+
+or, clone the repo and build it manually:
+
+```bash
+git clone https://github.com/eigenein/my-iot-rs.git
+cd my-iot-rs
+make
+sudo make install
+```
+
+Then, you'll need to create a configuration file `settings.yml`. It must contain exactly one object, please refer to [[Settings]] for more information.
+
+# File capabilities
+
+If you're not using [`make`](https://en.wikipedia.org/wiki/Make_(software)), you may need to manually set capabilities on the produced binary:
+
+```bash
+setcap cap_net_raw+ep /usr/local/bin/my-iot
+```
+
+This is needed to use some low-level protocols (for instance, [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol)) as a non-root user.
