@@ -4,7 +4,7 @@ This page is intended for people who want to contribute to the project and/or ma
 
 ## Service
 
-**Service** is an entity that provides a «_message_ producer-consumer» interface to something. «Something» can be a third-party web service or a real device or actually – anything, it doesn't really matter as soon as it fits the interface. While it seems to be too generic, it provides a lot of freedom and flexibility.
+**Service** is an entity that provides a «_message producer-consumer_» interface to something. «Something» can be a third-party web service or a real device or actually – anything, it doesn't really matter as soon as it fits the interface. While it seems to be too generic, it provides a lot of freedom and flexibility. We'll get to that.
 
 TODO
 
@@ -13,5 +13,9 @@ TODO
 TODO
 
 ## Message
+
+TODO
+
+## Consumer-producer
 
 TODO
