@@ -11,7 +11,7 @@ And no, I didn't think about the project name long enough.
 ## Getting Started
 
 - [[Installation]] will help you to install My IoT
-- [[Services Overview]] should give you an idea of the supported services
+- [[Services]] should give you an idea of the supported services
 - [[Automation Recipes]] may inspire you to automate something
 
 ## Why?
