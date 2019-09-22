@@ -1,0 +1,2 @@
+[![rustdoc](https://img.shields.io/badge/-rustdoc-lightgray.svg?logo=rust)](https://eigenein.github.io/my-iot-rs/my_iot/)
+[![Crates.io](https://img.shields.io/crates/v/my-iot?logo=rust)](https://crates.io/crates/my-iot)
