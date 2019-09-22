@@ -7,15 +7,13 @@ This page is intended for people who want to contribute to the project and/or ma
 
 **Service** is an entity that provides a «_message producer-consumer_» interface to something that is usually a third-party web service or a real device.
 
-TODO
-
 ## Sensor
 
-TODO
+![TODO](https://img.shields.io/badge/-TODO-orange)
 
 ## Message
 
-TODO
+![TODO](https://img.shields.io/badge/-TODO-orange)
 
 ## Interaction Example
 
