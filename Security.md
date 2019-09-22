@@ -3,3 +3,5 @@
 [![Crates.io](https://img.shields.io/crates/v/my-iot?logo=rust)](https://crates.io/crates/my-iot)
 
 My IoT does intentionally **not** include HTTPS and authentication, because [[NGINX Reverse Proxy]] does this very well.
+
+**Never publish your installation unprotected.**
