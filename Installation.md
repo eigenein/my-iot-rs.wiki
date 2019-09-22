@@ -27,4 +27,4 @@ If you didn't use `sudo make install`, you may need to manually set capabilities
 setcap cap_net_raw+ep /home/pi/.cargo/bin/my-iot
 ```
 
-This is needed to use some low-level protocols (for instance, [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol) for the [[Ping]] service) as a non-root user.
+This is needed to use some low-level protocols (for instance, [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol) for the [[Ping Service]]) as a non-root user.
