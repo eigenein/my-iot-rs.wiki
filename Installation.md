@@ -4,6 +4,8 @@
 cargo install my-iot
 ```
 
+or, [grab a pre-built release](https://github.com/eigenein/my-iot-rs/releases)
+
 or, clone the repo and build it manually:
 
 ```bash
@@ -19,10 +21,10 @@ Once configured, My IoT can be started by running `my-iot` binary.
 
 ## File capabilities
 
-If you're not using [`make`](https://en.wikipedia.org/wiki/Make_(software)), you may need to manually set capabilities on the produced binary:
+If you didn't use `sudo make install`, you may need to manually set capabilities on the produced binary:
 
 ```bash
-setcap cap_net_raw+ep /usr/local/bin/my-iot
+setcap cap_net_raw+ep /home/pi/.cargo/bin/my-iot
 ```
 
 This is needed to use some low-level protocols (for instance, [ICMP](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol)) as a non-root user.
