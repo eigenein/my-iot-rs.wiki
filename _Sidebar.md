@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Installation]]
   - [[Settings]]
+  - [[Security]]
   - [[NGINX Reverse Proxy]]
 - [[Services Overview]]
   - [[Automator]]
