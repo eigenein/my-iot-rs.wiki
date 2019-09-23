@@ -6,4 +6,8 @@
 - [[Services]]
   - [[Automator Service]]
     - [[Automation Recipes]]
+  - [[Buienradar Service]]
+  - [[Database Service]]
+  – [[Nest Service]]
+  - [[Telegram Service]]
 - [[Core Concepts]]
