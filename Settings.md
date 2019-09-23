@@ -6,7 +6,7 @@ My IoT is configured with a single [TOML](https://github.com/toml-lang/toml) fil
 
 ## Example
 
-```yaml
+```toml
 http_port = 8080
 
 [services.heartbeat]
