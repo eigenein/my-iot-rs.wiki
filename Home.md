@@ -1,5 +1,3 @@
-![as of 0.19.4](https://img.shields.io/badge/as%20of-0.19.4-green)
-
 ## What Is It?
 
 I'm writing something similar to [Home Assistant](https://www.home-assistant.io/) from ground up for my tiny set of Wi-Fi enabled devices.
