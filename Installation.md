@@ -13,7 +13,7 @@ make
 sudo make install
 ```
 
-Then, you'll need to create a configuration file `settings.yml`. Proceed to [[Settings]] for more information.
+Then, you'll need to create a configuration file. Proceed to [[Settings]] for more information.
 
 Once configured, My IoT can be started by running `my-iot` binary.
 
