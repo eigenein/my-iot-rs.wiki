@@ -5,5 +5,5 @@
   - [[NGINX Reverse Proxy]]
 - [[Services]]
   - [[Automator Service]]
-- [[Automation Recipes]]
+    - [[Automation Recipes]]
 - [[Core Concepts]]
