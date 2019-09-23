@@ -1,6 +1,3 @@
-![as of 0.19.4](https://img.shields.io/badge/as%20of-0.19.4-green)
-[![Crates.io](https://img.shields.io/crates/v/my-iot?logo=rust)](https://crates.io/crates/my-iot)
-
 This page is intended for people who want to contribute to the project and/or make advanced configurations.
 
 ## Service
