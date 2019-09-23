@@ -1,1 +1,1 @@
-**TODO**. For now please refer to: https://eigenein.com/my-iot-rs/my_iot/services/index.html
+**TODO**. For now please refer to: https://eigenein.com/my-iot-rs/my_iot/services
