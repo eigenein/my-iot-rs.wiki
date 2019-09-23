@@ -1,5 +1,3 @@
-[![as of 0.19.4](https://img.shields.io/badge/as%20of-0.19.4-green)](https://github.com/eigenein/my-iot-rs/releases/tag/0.19.4)
-
 [Nginx](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/) is a good way to publish your installation to the Internet. You can use the provided example to configure it.
 
 ## Checklist
