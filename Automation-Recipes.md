@@ -24,4 +24,17 @@ target_type = "Control"
 target_sensor = "telegram::<chat_id>::animation"
 ```
 
+### Match any camera
+
+```toml
+[[services.automator.scenarios]]
+description = "send any camera snapshots to Telegram"
+
+[[services.automator.scenarios.conditions]]
+SensorStartsWith = "nest::camera::"
+
+[[services.automator.scenarios.conditions]]
+SensorEndsWith = "::animated_image_url::change"
+```
+
 ## TODO
