@@ -1,4 +1,4 @@
-## Send animations of Nest camera events to Telegram
+## Send animations of [Nest](https://nest.com/) camera events to [Telegram](https://telegram.org/)
 
 ```toml
 [services.nest]
