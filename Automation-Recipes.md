@@ -1,5 +1,7 @@
 ## Send animations of [Nest](https://nest.com/) camera events to [Telegram](https://telegram.org/)
 
+This snippet will tell [[Automator Service]] to capture any `animated_image_url` changes and sends them out to specified Telegram chat:
+
 ```toml
 [services.nest]
 type = "Nest"
@@ -25,6 +27,8 @@ target_sensor = "telegram::<chat_id>::animation"
 ```
 
 ### Match any camera
+
+Match any sensor that relates to a Nest camera and `animated_image_url` change:
 
 ```toml
 [[services.automator.scenarios]]
