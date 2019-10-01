@@ -14,7 +14,7 @@ Description = my-iot
 After = network.target
 
 [Service]
-ExecStart = my-iot
+ExecStart = /home/pi/.cargo/bin/my-iot
 WorkingDirectory = /home/pi
 StandardOutput = journal
 StandardError = journal
@@ -23,6 +23,10 @@ User = pi
 
 [Install]
 WantedBy=multi-user.target
+```
+
+```sh
+sudo systemctl status my-iot
 ```
 
 ## Logs
