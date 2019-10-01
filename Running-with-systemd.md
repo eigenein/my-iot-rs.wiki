@@ -30,6 +30,7 @@ sudo systemctl enable my-iot
 sudo systemctl status my-iot
 sudo systemctl start my-iot
 sudo systemctl stop my-iot
+sudo systemctl restart my-iot
 ```
 
 ## Logs
