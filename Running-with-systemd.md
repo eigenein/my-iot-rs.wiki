@@ -26,6 +26,7 @@ WantedBy=multi-user.target
 ```
 
 ```sh
+sudo systemctl enable my-iot
 sudo systemctl status my-iot
 ```
 
