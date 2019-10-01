@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Installation]]
   - [[Settings]]
-  - [[systemd]]
+  - [[Running with systemd]]
   - [[Security]]
   - [[NGINX Reverse Proxy]]
 - [[Services]]
