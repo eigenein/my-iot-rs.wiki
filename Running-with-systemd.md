@@ -1,4 +1,4 @@
-For now please refer to https://www.raspberrypi.org/documentation/linux/usage/systemd.md
+For now please refer to [Raspberry Pi systemd page](https://www.raspberrypi.org/documentation/linux/usage/systemd.md).
 
 **TODO**
 
@@ -38,3 +38,5 @@ sudo systemctl restart my-iot
 ```sh
 journalctl -f -u my-iot
 ```
+
+See also: [https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs](How To Use Journalctl to View and Manipulate Systemd Logs).
