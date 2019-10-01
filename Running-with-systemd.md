@@ -4,7 +4,7 @@ For now please refer to https://www.raspberrypi.org/documentation/linux/usage/sy
 
 ## Example
 
-```bash
+```sh
 cat /lib/systemd/system/my-iot.service
 ```
 
@@ -23,4 +23,10 @@ User = pi
 
 [Install]
 WantedBy=multi-user.target
+```
+
+## Logs
+
+```sh
+journalctl -f -u my-iot
 ```
