@@ -42,3 +42,9 @@ Caused by:
 ```
 
 [The workaround](https://users.rust-lang.org/t/raspbian-buster-cargo-build-release-crash/33026) is to use `RUSTFLAGS=-Ccodegen-units=1`.
+
+## Upgrade one-liner for Raspberry Pi
+
+```sh
+RUSTFLAGS=-Ccodegen-units=1 cargo install --force my-iot && sudo systemctl restart my-iot
+```
