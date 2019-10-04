@@ -40,3 +40,9 @@ journalctl -f -u my-iot
 ```
 
 See also: [How To Use Journalctl to View and Manipulate Systemd Logs](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs).
+
+## Upgrade one-liner
+
+```sh
+RUSTFLAGS=-Ccodegen-units=1 cargo install --force my-iot && sudo systemctl restart my-iot
+```
