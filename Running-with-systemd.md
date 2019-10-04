@@ -14,7 +14,7 @@ Description = my-iot
 After = network.target
 
 [Service]
-ExecStart = /home/pi/.cargo/bin/my-iot
+ExecStart = /home/pi/.cargo/bin/my-iot --silent
 WorkingDirectory = /home/pi
 StandardOutput = journal
 StandardError = journal
