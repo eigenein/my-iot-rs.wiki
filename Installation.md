@@ -2,9 +2,9 @@
 cargo install my-iot
 ```
 
-or, [grab a pre-built release](https://github.com/eigenein/my-iot-rs/releases)
+or [grab a pre-built release](https://github.com/eigenein/my-iot-rs/releases)
 
-or, clone the repo and build it manually:
+or clone the repo and build it manually:
 
 ```bash
 git clone https://github.com/eigenein/my-iot-rs.git
@@ -47,4 +47,12 @@ Caused by:
 
 ```sh
 RUSTFLAGS=-Ccodegen-units=1 cargo install --force my-iot && sudo systemctl restart my-iot
+```
+
+## Cross-compilation for Raspberry Pi
+
+### Raspberry Pi Zero (W)
+
+```sh
+make docker/build/arm-unknown-linux-gnueabihf
 ```
