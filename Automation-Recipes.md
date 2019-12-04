@@ -22,7 +22,7 @@ Sensor = "nest::camera::<camera_id>::animated_image_url::change"
 
 [[services.automator.scenarios.actions]]
 action = "Repeat"
-target_type = "Control"
+target_type = "Write"
 target_sensor = "telegram::<chat_id>::animation"
 ```
 
@@ -40,5 +40,3 @@ SensorStartsWith = "nest::camera::"
 [[services.automator.scenarios.conditions]]
 SensorEndsWith = "::animated_image_url::change"
 ```
-
-## TODO
