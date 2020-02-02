@@ -1,3 +1,9 @@
+```sh
+curl -s https://api.github.com/repos/eigenein/my-iot-rs/releases/latest | grep -o "https://github.com/eigenein/my-iot-rs/releases/download/.*/my-iot-arm-unknown-linux-gnueabihf"
+```
+
+### Other installation methods
+
 ```bash
 cargo install my-iot
 ```
@@ -42,12 +48,6 @@ Caused by:
 ```
 
 [The workaround](https://users.rust-lang.org/t/raspbian-buster-cargo-build-release-crash/33026) is to use `RUSTFLAGS=-Ccodegen-units=1`.
-
-## Upgrade one-liner for Raspberry Pi
-
-```sh
-RUSTFLAGS=-Ccodegen-units=1 cargo install --force my-iot && sudo systemctl restart my-iot
-```
 
 ## Cross-compilation for Raspberry Pi
 
