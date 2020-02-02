@@ -3,7 +3,7 @@
 ### Raspberry Pi Zero (W)
 
 ```sh
-wget `curl -s https://api.github.com/repos/eigenein/my-iot-rs/releases/latest | grep -o "https://github.com/eigenein/my-iot-rs/releases/download/.*/my-iot-arm-unknown-linux-gnueabihf"` -O my-iot && chmod +x my-iot && setcap cap_net_raw+ep my-iot
+wget `curl -s https://api.github.com/repos/eigenein/my-iot-rs/releases/latest | grep -o "https://github.com/eigenein/my-iot-rs/releases/download/.*/my-iot-arm-unknown-linux-gnueabihf"` -O my-iot && chmod +x my-iot && sudo setcap cap_net_raw+ep my-iot
 ```
 
 ## [Crates.io](https://crates.io/)
