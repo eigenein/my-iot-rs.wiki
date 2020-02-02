@@ -4,7 +4,7 @@
 curl -s https://api.github.com/repos/eigenein/my-iot-rs/releases/latest | grep -o "https://github.com/eigenein/my-iot-rs/releases/download/.*/my-iot-arm-unknown-linux-gnueabihf"
 ```
 
-## Crates.io
+## [Crates.io](https://crates.io/)
 
 ```bash
 cargo install my-iot
