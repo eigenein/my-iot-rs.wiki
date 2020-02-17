@@ -6,12 +6,6 @@ And no, I didn't think about the project name long enough.
 
 [[Home.png]]
 
-## Getting Started
-
-- [[Installation]] will help you to install My IoT
-- [[Services]] should give you an idea of the supported services
-- [[Automation Recipes]] may inspire you to automate something
-
 ## Why?
 
 - I want to learn [Rust](https://www.rust-lang.org/)
