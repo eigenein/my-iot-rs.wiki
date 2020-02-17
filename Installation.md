@@ -28,7 +28,7 @@ Caused by:
 
 [The workaround](https://users.rust-lang.org/t/raspbian-buster-cargo-build-release-crash/33026) is to use `RUSTFLAGS=-Ccodegen-units=1`.
 
-## Cargo
+## Compile
 
 ```bash
 git clone https://github.com/eigenein/my-iot-rs.git
