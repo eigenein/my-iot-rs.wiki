@@ -4,7 +4,7 @@
   - [[systemd]]
   - [[Security]]
   - [[NGINX]]
-- [[Services]]
+- Services
   - [[Buienradar]]
   - [[Database]]
   - [[Nest]]
