@@ -16,5 +16,5 @@ And no, I didn't think about the project name long enough.
 
 - [Rust](https://www.rust-lang.org/)
 - [Rouille](https://github.com/tomaka/rouille)
-- [markup.rs](https://github.com/utkarshkukreti/markup.rs)
+- [Askama](https://github.com/djc/askama)
 - [Bulma](https://bulma.io/)
