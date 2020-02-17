@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Installation]]
   - [[Settings]]
-  - [[Systemd]]
+  - [[systemd]]
   - [[Security]]
   - [[NGINX]]
 - [[Services]]
